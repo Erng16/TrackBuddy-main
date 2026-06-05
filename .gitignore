@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+server/node_modules/
+
+
+# Environment Variables
+server/.env
+.env
+.env.local
+.env.*.local
+
+# Build & Cache
+frontend/dist/
+frontend/.vite/
+frontend/deps/
+frontend/build/
+
+# Fonts
+frontend/src/Fonts/
+
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
